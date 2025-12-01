@@ -1,0 +1,173 @@
+:root {
+            --bg-dark: #2e1f36;             
+            --afpa-green: #4da037;          
+            --afpa-nav-green: #7dbb2e;     
+            --card-border: #bd80d1;        
+            --card-bg: rgba(106, 122, 141, 0.25); 
+            --text-white: #ffffff;
+        }
+
+        body {
+            background: linear-gradient(135deg, #2e1f36 0%, #1a1025 100%);
+            color: var(--text-white);
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding-bottom: 50px;
+        }
+
+        .header-container {
+            display: flex;
+            align-items: stretch;
+            background-color: white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 100;
+        }
+
+        .logo-box {
+            background-color: white;
+            padding: 10px 20px 10px 40px;
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .afpa-text {
+            font-size: 3.5rem;
+            font-weight: bold;
+            color: #000;
+            line-height: 1;
+            letter-spacing: -2px;
+        }
+
+        .leaf-icon {
+            width: 35px;
+            height: 35px;
+            background-color: #8cc63f;
+            border-radius: 50% 0 50% 50%;
+            transform: rotate(-45deg) translate(5px, -10px);
+            display: inline-block;
+            margin-left: 5px;
+        }
+
+        .navbar-custom {
+            flex-grow: 1;
+            background-color: var(--afpa-nav-green);
+            display: flex;
+            align-items: center;
+            padding: 0;
+        }
+
+        .nav-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            height: 100%;
+            width: 100%;
+        }
+
+        .nav-item-custom {
+            height: 100%;
+            border-right: 1px solid rgba(255,255,255,0.5);
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-link-custom {
+            color: white;
+            text-decoration: none;
+            padding: 0 25px;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            font-size: 1rem;
+            white-space: nowrap;
+            transition: background 0.2s;
+        }
+
+        .nav-link-custom:hover {
+            background-color: #6da326;
+        }
+        
+        .active-page {
+            background-color: #6da326 !important; 
+        }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: black;
+            font-size: 2rem;
+            cursor: pointer;
+            padding-right: 20px;
+            margin-left: auto;
+        }
+
+        @media (max-width: 992px) {
+            .header-container { flex-wrap: wrap; align-items: center; }
+            .logo-box { padding: 10px 20px; }
+            .afpa-text { font-size: 2.5rem; }
+            .mobile-toggle { display: block; }
+            .navbar-custom { display: none; width: 100%; flex-direction: column; }
+            .navbar-custom.open { display: flex; }
+            .nav-list { flex-direction: column; width: 100%; }
+            .nav-item-custom { width: 100%; border-right: none; border-bottom: 1px solid rgba(255,255,255,0.3); justify-content: center; }
+            .nav-link-custom { padding: 15px; width: 100%; justify-content: center; }
+        }
+
+        
+        .main-title-pill {
+            background-color: var(--afpa-green);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.6rem;
+            text-transform: uppercase;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            display: inline-block;
+            width: 100%;
+            max-width: 800px;
+        }
+
+        .content-box {
+            border: 2px solid var(--card-border); 
+            border-radius: 15px;
+            background-color: var(--card-bg);
+            padding: 25px;
+            height: 100%; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .box-pill {
+            background-color: var(--afpa-green);
+            color: white;
+            padding: 8px 40px;
+            border-radius: 30px;
+            font-weight: bold;
+            display: table;
+            margin: -40px auto 20px auto;
+            font-size: 1.1rem;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+            position: relative;
+            top: 15px;
+        }
+
+        .box-text {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-top: 10px;
+        }
+
+        ul.custom-list {
+            padding-left: 20px;
+            list-style-type: none;
+        }
+        ul.custom-list li { margin-bottom: 5px; }
+
+        .col-lg-6 {
+            margin-bottom: 30px;
+        }

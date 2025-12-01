@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Afpa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    </head>
+<body>
+
+    <header class="header-container">
+        <div class="logo-box">
+            <span class="afpa-text">Afpa</span>
+            <span class="leaf-icon"></span>
+        </div>
+        <button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+        <nav class="navbar-custom" id="mainMenu">
+            <ul class="nav-list">
+                  <li class="nav-item-custom"><a href="index.html" class="nav-link-custom active-page">Accueil</a></li>
+                <li class="nav-item-custom"><a href="formationDWWM.html" class="nav-link-custom">La formation</a></li>
+                <li class="nav-item-custom"><a href="temoignages.html" class="nav-link-custom">Ils témoignent</a></li>
+                <li class="nav-item-custom"><a href="references.html" class="nav-link-custom">Nos références</a></li>
+                <li class="nav-item-custom"><a href="contact.html" class="nav-link-custom ">Nous contacter</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="custom-hero-card">
+            
+            <div class="main-title-capsule">
+                Dévenez développeur web
+            </div>
+
+            <div class="subtitle-rect">
+                Une formation gratuite et rémunérée<br>
+                pour les demandeurs d'emploi
+            </div>
+
+            <button class="btn-red-pill">
+                Je découvre la formation
+            </button>
+
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("mainMenu");
+            menu.classList.toggle("open");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Témoignages - Afpa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style4.css">
+</head>
+<body>
+
+    <header class="header-container">
+        <div class="logo-box">
+            <span class="afpa-text">Afpa</span>
+            <span class="leaf-icon"></span>
+        </div>
+        <button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+        <nav class="navbar-custom" id="mainMenu">
+            <ul class="nav-list">
+                 <li class="nav-item-custom"><a href="index.html" class="nav-link-custom">Accueil</a></li>
+                <li class="nav-item-custom"><a href="formationDWWM.html" class="nav-link-custom">La formation</a></li>
+                <li class="nav-item-custom"><a href="temoignages.html" class="nav-link-custom">Ils témoignent</a></li>
+                <li class="nav-item-custom"><a href="references.html" class="nav-link-custom">Nos références</a></li>
+                <li class="nav-item-custom"><a href="contact.html" class="nav-link-custom active-page">Nous contacter</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container text-center">
+        
+        <h1 class="main-header-pill">Les stagiaires témoignent</h1>
+
+        <div class="row g-4 justify-content-center">
+            
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="testimonial-card">
+                    <div class="photo-frame">
+                        <img src="PhotosTemoignages/AlexisGarnier.jpg" alt="Alexis Garnier">
+                    </div>
+                    <div class="name-badge">Alexis Garnier</div>
+                    <div class="job-info">
+                        Développeur<br>
+                        WISY, Tulle
+                    </div>
+                    <div class="testimonial-text">
+                        A Cogolin, je m’ennuyais. L’immobilier, ce n’était pas pour moi. J’avais envie de changer et de me lancer dans quelque chose que j’aimerais vraiment. C’est un bilan de compétences qui a confirmé mes aspirations pour le développement web. J’ai intégré la formation de Brive en 2018. Je n’ai jamais travaillé dans l’informatique mais c’était toute ma passion. Avec 35 heures de formation par semaine, 6 mois sur site et 2 mois en entreprise, je peux dire qu’on apprend beaucoup. Notre groupe a bien fonctionné avec de l’écoute et de l’entraide. La compétition, c’était avant.
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="testimonial-card">
+                    <div class="photo-frame">
+                        <img src="PhotosTemoignages/SarahChesnee.jpg" alt="Sarah Chesnée">
+                    </div>
+                    <div class="name-badge">Sarah Chesnée</div>
+                    <div class="job-info">
+                        Développeuse Web<br>
+                        SII, Bordeaux
+                    </div>
+                    <div class="testimonial-text">
+                        Si je devais résumer mon orientation professionnelle, je dirais que je suis passée du côté obscur de la force, de la théorie à la technique. J’ai fait des études en marketing et communication digitale. Après l’obtention de mon diplôme, j’ai cherché du travail pendant plus d’un an et demi. A 24 ans, j’ai dû retourner vivre chez mes parents. La formation de développeur AFPA, c’est pour moi un nouveau départ. D’abord, à l’Afpa, j’ai appris à voir mes expériences précédentes comme un atout pour mon nouveau métier, et non comme un échec. Grâce à tout ce que j’ai acquis ici, des bases solides, des méthodes de travail qui me permettent d’être autonome.
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="testimonial-card">
+                    <div class="photo-frame">
+                        <img src="PhotosTemoignages/AntoineGermanique.jpg" alt="Antoine Germanique">
+                    </div>
+                    <div class="name-badge">Antoine Germanique</div>
+                    <div class="job-info">
+                        Développeur Full-stack JS<br>
+                        ADNEOM, Bruxelles
+                    </div>
+                    <div class="testimonial-text">
+                        Mes expériences professionnelles précédentes avaient été diverses et variées; liées principalement au monde du graphisme. Ces activités ne m’apportaient pas la satisfaction et la stabilité que je recherchais. Après la découverte d’un intérêt pour la programmation, j’ai décidé de consolider mes connaissances en suivant la formation développeur de l’AFPA. Grâce à cette formation, j’ai pu bénéficier d’un environnement d’apprentissage favorable me donnant accès à des bases solides couvrant la totalité du spectre du monde du développement Web. J’y ai également trouvé une équipe humainement investie.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("mainMenu");
+            menu.classList.toggle("open");
+        }
+    </script>
+</body>
+</html>
